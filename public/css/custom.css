@@ -1,0 +1,41 @@
+/* public/css/custom.css */
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #003c8b; 
+}
+
+.table-striped tbody tr:hover {
+  background-color: #bae1ff; /* biru hover */
+}
+
+html, body {
+  overflow-x: hidden; /* Supaya tidak bisa scroll horizontal */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  max-width: 100%;
+}
+
+.tulisan-bold th {
+  font-weight: 500;
+}
+
+.box-umkm {
+  font-family: 'Poppins', sans-serif;
+  color: rgb(232, 246, 255);
+  padding: 16px;
+  border-radius: 5px;
+}
+
+.teks-alamat {
+  margin: 0;
+}
+
+.box-daftarBerita{
+  padding: 16px;
+  border-radius: 5px;
+}

@@ -1,0 +1,11 @@
+7 Agustus 2025 23:14
+Mulai masuk ke codingan dinamis.
+
+
+Kurang:
+1. Rapihin Project folder (Aman)
+2. Tampilan Client ()
+3. Koneksi db ke Halaman Client
+4. Peta Lokasi Trawas
+5. Uji Coba Keseluruhan Fungsional
+5. Uji Coba Keseluruhan Responsive
